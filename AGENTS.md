@@ -3,8 +3,8 @@
 The Home Assistant integration for D2HA, in the catalogue of Home Assistant's Marketplace
 (the HACS default list).
 **Claude** owns this repository and the app repository (`Arborae/docker2homeassistant`).
-Kimi is no longer used: its area passed to Claude on 2026-11-19. **Antigravity** (Google) is
-the supporting assistant, for reviews and second opinions. The owner merges and releases.
+Kimi is no longer used: its area passed to Claude on 2026-11-19. Claude works alone; another AI is used only when the
+owner decides so. The owner merges and releases.
 
 ## Layout
 
@@ -29,8 +29,8 @@ the supporting assistant, for reviews and second opinions. The owner merges and 
 - Before a pull request: facts from the source, tests pass (`pytest -q`), new behaviour has
   tests, Unix line endings, no permission changes, no secrets or personal data, read your
   whole diff.
-- Every pull request gets a second review before the owner merges it: by the supporting
-  assistant (Antigravity) when available, otherwise by the owner.
+- Every pull request gets a second review before the owner merges it: by Claude with
+  its own checks, and by the owner when needed.
 - Commits use the GitHub noreply address and a `Co-Authored-By` trailer with the agent name.
 - Entities are built on the container `key`, never on `id` or `name`. Never log or expose
   the token.
