@@ -1,5 +1,18 @@
 # D2HA for Home Assistant
 
+<p align="center">
+  <a href="https://github.com/Arborae/ha-d2ha/actions/workflows/tests.yml"><img src="https://github.com/Arborae/ha-d2ha/actions/workflows/tests.yml/badge.svg" alt="Tests" /></a>
+  <a href="https://github.com/Arborae/ha-d2ha/actions/workflows/hassfest.yml"><img src="https://github.com/Arborae/ha-d2ha/actions/workflows/hassfest.yml/badge.svg" alt="Hassfest" /></a>
+  <a href="https://github.com/Arborae/ha-d2ha/actions/workflows/hacs.yml"><img src="https://github.com/Arborae/ha-d2ha/actions/workflows/hacs.yml/badge.svg" alt="HACS" /></a>
+  <a href="https://github.com/Arborae/ha-d2ha/releases/latest"><img src="https://img.shields.io/github/v/release/Arborae/ha-d2ha?color=00b585" alt="Release" /></a>
+  <img src="https://img.shields.io/badge/Home%20Assistant-2026.8%2B-18BCF2?logo=homeassistant&amp;logoColor=white" alt="Home Assistant 2026.8+" />
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/Arborae/ha-d2ha" alt="License" /></a>
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Arborae/ha-d2ha/main/images/social-preview.png" width="800" alt="D2HA for Home Assistant — container updates as native update entities" />
+</p>
+
 The Home Assistant integration for [D2HA](https://github.com/Arborae/docker2homeassistant):
 know which containers have updates, read the release notes and update them — from your
 dashboards and automations.
